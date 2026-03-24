@@ -1,0 +1,684 @@
+/*
+  style.css
+  Main site styling for 8-COUTURE including layout, colors, cards, forms, and footers.
+*/
+
+/* Google Fonts - Karla */
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+/* Color Palette */
+:root {
+    --primary: #CFC2B2;
+    --accent: #C6AB79;
+    --dark: #21060E;
+    --light: #f5f5f5;
+}
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: karla, sans-serif;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+/* Container */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--primary);
+    display: flex;
+    padding: 5px;
+    text-align: center;
+    width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+nav {
+    background-color: var(--primary);
+    padding: 10px 0;
+    width: 80%;
+}
+
+/* Navigation Links */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+/* Navigation List Items */
+nav ul li {
+    margin: 0 15px;
+}
+
+/* Navigation Links */
+nav ul li a {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Navigation Links Hover Effect */
+nav ul li a:hover {
+    color: var(--accent);
+    background-color: var(--dark);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.nav-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--dark);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.navbar {
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+/* logo */
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+/* logo img */
+.logo img {
+    border-radius: 50px;
+    width: 100%;
+    height: auto;
+}
+
+/* Header */
+.header {
+    background-image: url('Assets/Image/Header.jpg');
+    height: 180vh;
+    padding: 40px 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: var(--accent);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Titles */
+.header h1 {
+    font-size: 4rem;
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Header Subtitles */
+.header h2 {
+    font-size: 4rem;
+    margin-top: 120vh;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+/* Main Content */
+.content {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Collections Heading */
+.collections-heading {
+    margin-bottom: 30px;
+}
+
+/* Collections Heading Titles */
+.collections-heading h2 {
+    font-size: 2.8em;
+    color: var(--dark);
+}
+
+/* Collections Heading Subtitles */
+.collections-heading p {
+    font-size: 1.5em;
+    color: var(--dark);
+    margin-top: 10px;
+}
+
+/* Collections Grid */
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Collection Items */
+.collections-grid .collection-item {
+    background-color: var(--primary);
+    border-radius: 10px;
+    color: var(--dark);
+}
+
+/* Collection Item Images */
+.collection-item img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Collection Item Titles */
+.collection-item h3 {
+    margin-top: 5px 10px;
+    font-size: 1.5em;
+}
+
+/* Marquee Section */
+.marquee {
+    margin-top: 20px;
+    background-color: var(--primary);
+    color: var(--dark);
+    font-size: 1.1rem;
+    font-weight: 600;
+    overflow: hidden;
+    position: relative;
+    padding: 10px 0;
+}
+
+.marquee-scroll {
+    display: inline-flex;
+    gap: 50px;
+    align-items: center;
+    white-space: nowrap;
+    animation: marquee 18s linear infinite;
+}
+
+.marquee-scroll span {
+    display: inline-block;
+}
+
+.marquee a {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.marquee a:hover {
+    color: var(--accent);
+}
+
+.marquee i {
+    margin-right: 5px;
+    color: var(--accent);
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.contact-item {
+    margin-top: 20px;
+}
+
+.contact-item h2 {
+    margin-bottom: 3px;
+    font-size: 1.2rem;
+}
+
+.contact-item p {
+    margin: 2px 0;
+    line-height: 1.35;
+}
+
+/* Featured Products */
+.featured-product {
+    margin-top: 20px;
+}
+
+/* Featured Product Titles */
+.featured-product h2 {
+    font-size: 2.5em;
+    color: var(--dark);
+    margin-bottom: 5px;
+}
+
+/* Featured Product Subtitles */
+.featured-product p {
+    font-size: 1.2em;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+/* Featured Product Grid */
+.featured-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Product Items */
+.product-item {
+    background-color: var(--primary);
+    border-radius: 10px;
+    color: var(--dark);
+}
+
+/* Product Item Images */
+.product-item img {
+    width: 100%;
+    height: 500px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Product Item Titles */
+.product-item h3 {
+    margin-top: 5px 10px;
+    font-size: 1.0em;
+}
+
+/* Product Item Descriptions */
+.product-item p {
+    color: var(--dark);
+    font-size: 0.9em;
+}
+
+/* Product Item Prices */
+.product-item small {
+    font-size: 0.8em;
+    color: var(--dark);
+}
+
+/* Product Item Buttons */
+.product-item button {
+    background-color: var(--accent);
+    color: var(--dark);
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Product Item Buttons Hover Effect */
+.product-item button:hover {
+    background-color: var(--dark);
+    color: var(--accent);
+}
+
+/* About Us Section */
+.about-us {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* About Us Titles */
+.about-us h2 {
+    font-size: 2.5em;
+    color: var(--dark);
+    margin-bottom: 5px;
+}
+
+/* About Us Subtitles */
+.about-us p {
+    font-size: 1.2em;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.contact {
+    background-color: var(--primary);
+    color: var(--dark);
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.contact p {
+    font-size: 1.2em;
+    color: var(--dark);
+}
+
+.contact-us {
+    justify-content: center;
+    align-items: center;
+    color: #21060E;
+    text-align: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.contact-us h2 {
+    font-size: 40px;
+    font-family: Italianno;
+}
+
+.contact-us p {
+    font-size: 20px;
+    font-family: Italianno;
+    margin-top: 5px;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.contact-details1 {
+    text-align: left;
+    width: 35%;
+}
+
+.contact-details1 h2 {
+    font-size: 1.5rem;
+}
+
+.contact-details1 p {
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+.contact-messageBox {
+    background-color: var(--primary);
+    color: #21060E;
+    border-radius: 10px;
+    text-align: left;
+    padding: 10px;
+    width: 40%;
+}
+
+.contact-messageBox-page {
+    background-color: var(--primary);
+    color: #21060E;
+    border-radius: 10px;
+    text-align: left;
+    padding: 10px;
+    width: 60%;
+    margin: auto;
+}
+.contact-messageBox input{
+    height: 10vh;
+}
+.contact-messageBox textarea{
+    height: 40vh;
+}
+.contact-messageBox input,
+.contact-messageBox textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #DCD1BE;
+}
+
+.contact-messageBox-page input,
+.contact-messageBox-page textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #DCD1BE;
+}
+
+.contact-messageBox input[type="submit"] {
+    background-color: #DCD1BE;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contact-messageBox-page input[type="submit"] {
+    background-color: #DCD1BE;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contact-messageBox input[type="submit"]:hover {
+    background-color: #21060E;
+    color: #C6AB79;
+}
+
+.contact-messageBox-page input[type="submit"]:hover {
+    background-color: #21060E;
+    color: #C6AB79;
+}
+
+footer {
+    background-color: var(--primary);
+    text-align: center;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+footer p {
+    font-size: 1.2em;
+    color: var(--dark);
+    padding: 5px;
+}
+
+.Footer-details {
+    width: 40%;
+}
+
+.footer-logo {
+    background-image: url(Assets/Image/Footer\ Logo.jpeg);
+    background-size: cover;
+    border-radius: 30px;
+    height: 50px;
+    width: 50px;
+    margin: auto;
+}
+
+.Footer-details p {
+    font-size: 1.2em;
+    color: var(--dark);
+    margin-top: 15px;
+}
+
+/* Footer Quick Links (remove bullets) */
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.quick-links h3 {
+    font-size: 1.5rem;
+    padding-bottom: 5px;
+}
+
+.quick-links li {
+    font-size: 1.2rem;
+    padding: 5px;
+}
+
+.quick-links a {
+    color: var(--dark);
+    text-decoration: none;
+}
+
+.quick-links a:hover {
+    padding: 10px 20px;
+    background-color: var(--dark);
+    color: var(--accent);
+}
+
+.teams {
+    margin-top: 4%;
+    background-color: #CFC2B2;
+    padding: 50px;
+    text-align: center;
+    align-items: center;
+    color: #21060E;
+}
+
+.teams h2 {
+    font-size: 40px;
+    font-family: Italianno;
+}
+
+.teams p {
+    font-size: 20px;
+    font-family: Italianno;
+    margin-top: 5px;
+}
+
+.team-members {
+    margin-top: 5%;
+}
+
+.team-member {
+    margin-top: 5%;
+    width: 45%;
+}
+
+.team-member1,
+.team-member2 {
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+}
+
+.CEO {
+    background-image: url(Assets/Image/Kendra.jpg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.creativeDirector {
+    background-image: url(Assets/Image/Dant.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.creativeDirector {
+    background-image: url(Assets/Image/Dant.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.Manager {
+    background-image: url(Assets/Image/Vivian.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.FashionDesigner {
+    background-image: url(Assets/Image/Crystal.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.SalesAssociate {
+    background-image: url(Assets/Image/Tapsco.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.MarketingManager {
+    background-image: url(Assets/Image/Churchill.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.admin {
+    background-image: url(Assets/Image/Kelvin.jpeg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.team-card {
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}

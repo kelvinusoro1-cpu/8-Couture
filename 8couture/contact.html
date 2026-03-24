@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- 8-COUTURE contact page with form posting to submit-form.php -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <title>8 COUTURE - Contact</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Contact page container start -->
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="Assets/Image/logo.jpeg" alt="Logo"></a>
+            </div>
+            <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+            <nav id="primary-navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header">
+            <h1>Contact Us</h1>
+            <h2>8-COUTURE</h2>
+        </div>
+        <main class="content">
+            <section class="collections-heading">
+                <h2>Get In Touch</h2>
+                <p>We will respond as soon as possible.</p>
+            </section>
+            <div class="contact-messageBox-page">
+                <!-- Contact form section -->
+                <div class="contact-messageBox">
+
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+                    <input type="hidden" name="access_key" value="546ef007-6a94-430a-b753-d1c357e190f3">
+                    <!-- Name field -->
+                    <label for="name">Name</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <!-- Email field -->
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <!-- Message field -->
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+                    <!-- Submit button -->
+                    <input type="submit" value="Send Message">
+                </form>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-flex">
+                <div class="Footer-details">
+                    <div class="footer-logo"></div>
+                    <p>Contact our team anytime for orders and support.</p>
+                </div>
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p>&copy; 2026 8-COUTURE</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

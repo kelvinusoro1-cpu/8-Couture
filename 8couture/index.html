@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<!-- 8-COUTURE homepage with hero, products, team and contact sections -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <title>8-COUTURE</title>
+</head>
+
+<body>
+    <!-- Main container for the entire page -->
+    <div class="container">
+        <!-- Page container start -->
+        <!-- Navigation bar with logo and links -->
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="Assets/Image/logo.jpeg" alt="8-COUTURE Logo"></a>
+            </div>
+            <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+            <nav id="primary-navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- HEADER SECTION - Hero section with background image and company name -->
+        <div class="header">
+            <h1>8 Couture</h1>
+            <h2>Corporate Fashion House</h2>
+        </div>
+
+        <!-- Main content of the page -->
+        <main>
+            <!-- Content goes here -->
+
+            <!-- COLLECTIONS SECTION - Displays main collection categories -->
+            <div class="content">
+                <!-- Collections heading -->
+                <section class="collections-heading">
+                    <h2>Our Collections</h2>
+                    <p>Discover our range of elegant clothing</p>
+                </section>
+                <!-- Collections grid -->
+                <section class="collections-grid">
+                    <!-- Each collection item includes an image and a title -->
+
+                    <!-- Collection item 1 -->
+                    <div class="collection-item">
+                        <img src="Assets/Image/Collection 1.png" alt="Collection 1">
+                        <h3>Luxe Two Piece</h3>
+                    </div>
+
+                    <!-- Collection item 2 -->
+                    <div class="collection-item">
+                        <img src="Assets/Image/Collection 2.png" alt="Collection 2">
+                        <h3>Elixir Flare</h3>
+                    </div>
+
+                    <!-- Collection item 3 -->
+                    <div class="collection-item">
+                        <img src="Assets/Image/Collection 3.png" alt="Collection 3">
+                        <h3>Elixir Ruffles</h3>
+                    </div>
+
+                </section>
+            </div>
+
+            <!-- MARQUEE SECTION - Scrolling announcements or promotions -->
+            <div class="marquee">
+                <div class="marquee-scroll">
+                    <span><a href="events.html"><i class="fa fa-bell"></i>New arrivals available!</a></span>
+                    <span><a href="events.html"><i class="fa fa-tag"></i>Special offers this week!</a></span>
+                    <span><a href="events.html"><i class="fa fa-bell"></i>New arrivals available!</a></span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="featured-product">
+                    <h2>Featured Product</h2>
+                    <p>Discover our latest creation</p>
+                </div>
+
+                <!-- Featured products grid -->
+                <section class="featured-product-grid">
+
+                    <!-- Each product item includes an image, title, price, and Add to Cart button -->
+
+                    <!-- Product item 1 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product1.png" alt="Collection 1">
+                        <h3>Elixir Ruffles</h3>
+                        <p>(Purple)</p>
+                        <small>$199.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+
+                    <!-- Product item 2 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product2.png" alt="Collection 2">
+                        <h3>Catty Flair</h3>
+                        <p>(Creme)</p>
+                        <small>$299.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+
+                    <!-- Product item 3 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product3.png" alt="Collection 3">
+                        <h3>Catty Flair</h3>
+                        <p>(Orange)</p>
+                        <small>$199.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+
+                    <!-- Product item 4 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product4 (1).png" alt="Collection 4">
+                        <h3>Elixir Flare</h3>
+                        <p>(Gold)</p>
+                        <small>$399.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+
+                    <!-- Product item 5 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product5 (1).png" alt="Collection 5">
+                        <h3>Catty Flair</h3>
+                        <p>(Lilac)</p>
+                        <small>$499.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+
+                    <!-- Product item 6 -->
+                    <div class="product-item">
+                        <img src="Assets/Image/Featured Product6.jpg" alt="Collection 6">
+                        <h3>Midnight Bloom</h3>
+                        <p>(Emerald Green)</p>
+                        <small>$599.99</small><br>
+                        <!-- Add to Cart button that triggers addCart() function -->
+                        <button onclick="addCart()">Add to Cart</button>
+                    </div>
+                </section>
+
+
+                <!-- ABOUT US SECTION - Information about the company -->
+                <div class="about-us">
+                    <h2>About Us</h2>
+                    <p>A company where taste meets elegant quality. Our exclusive designs are crafted with precision,
+                        delivering timeless elegance for clients who value sophistication and distinction. We create
+                        sharp, refined outfits tailored for command attention with confidence and style.</p>
+                </div>
+
+                <!-- QUICK CONTACT SECTION - Display basic contact information -->
+                <div class="contact">
+                    <p>Visit Us today at,<br>376 Herbert Macaulay Way,Yaba, Lagos State, Nigeria<br>Open daily from 9:00
+                        AM to 5:00 PM</p>
+                </div>
+
+                <!-- DETAILED CONTACT SECTION - Contact form and detailed info -->
+                <div class="contact-us">
+                    <h2>Contact Us</h2>
+                    <p>For inquiries, please contact us at:</p>
+                    <div class="contact-details">
+                        <!-- Contact details: Location, Phone, Email, Hours -->
+                        <div class="contact-details1">
+
+                            <!-- Location information -->
+                            <div class="location">
+                                <h2>Location:</h2>
+                                <p>376 Herbert Macaulay Way, Yaba, Lagos State, <br>Nigeria</p>
+                            </div>
+
+                            <!-- Phone number information -->
+                            <div class="contact-item">
+                                <h2>Phone Number:</h2>
+                                <p>+234 1 234 5678</p>
+                                <p>+234 1 234 5678</p>
+                            </div>
+
+                            <!-- Email information -->
+                            <div class="contact-item">
+                                <h2>Email:</h2>
+                                <p>info@company.com</p>
+                            </div>
+
+                            <!-- Opening hours information -->
+                            <div class="contact-item">
+                                <h2>Opening Hours:</h2>
+                                <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                                <p>Saturday: 10:00 AM - 4:00 PM</p>
+                                <p>Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        <!-- Contact form for customer messages -->
+                        <div class="contact-messageBox">
+                            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                                
+                                <input type="hidden" name="access_key" value="546ef007-6a94-430a-b753-d1c357e190f3">
+
+                                <!-- Name input field -->
+                                <label for="name">Name</label><br>
+                                <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+                                <!-- Email input field -->
+                                <label for="email">Email</label><br>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required><br><br>
+
+                                <!-- Message textarea -->
+                                <label for="message">Message</label><br>
+                                <textarea id="message" name="message" rows="4" cols="50"
+                                    placeholder="How can we help you?" required></textarea><br><br>
+
+                                <!-- Submit button -->
+                                <input type="submit" value="Send Message">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-flex">
+                <!-- Footer container -->
+                <!-- Footer company details and logo -->
+                <div class="Footer-details">
+                    <div class="footer-logo"></div>
+                    <p>Your trusted destination for elegant,fashion clothing. We offer a wide range of high-quality
+                        clothing for women.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr>
+            <!--Copyright Notice-->
+            <p>&copy; 2026 8-COUTURE. All rights reserved.</p>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

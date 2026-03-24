@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- 8-COUTURE team page with member cards and role details -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <title>8 COUTURE - TEAM</title>
+</head>
+
+<body>
+
+    <!-- Main container for the entire page -->
+    <div class="container">
+        <!-- Team page container start -->
+        <!-- Navigation bar with logo and links -->
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="Assets/Image/logo.jpeg" alt="8-COUTURE Logo"></a>
+            </div>
+            <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+            <nav id="primary-navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- HEADER SECTION - Hero section with background image and company name -->
+        <div class="header">
+            <h1>Board Of Trustees</h1>
+            <h2>8 COUTURE</h2>
+        </div>
+
+        <!-- MARQUEE SECTION - Scrolling announcements or promotions -->
+        <div class="marquee">
+            <div class="marquee-scroll">
+                <span><a href="events.html"><i class="fa fa-bell"></i>New arrivals available!</a></span>
+                <span><a href="events.html"><i class="fa fa-tag"></i>Special offers this week!</a></span>
+                <span><a href="events.html"><i class="fa fa-bell"></i>New arrivals available!</a></span>
+            </div>
+        </div>
+
+        <!-- Main content of the page -->
+        <main>
+            <!-- Content goes here -->
+
+            <!-- TEAM SECTION - Displays all team members -->
+            <div class="content">
+                <div class="teams">
+                    <h2>Our Team</h2>
+                    <p>Meet the talented individuals behind 8 Couture</p>
+                    <div class="team-members">
+                        <!-- TEAM MEMBER 1: CEO Kendra Aghedo - Clickable to show role -->
+                        <div class="team-members team-card">
+                            <div class="CEO"></div>
+                            <h3>Kendra Aghedo</h3>
+                            <p>C.E.O</p>
+                            <!-- Role description display area -->
+                            <p id="role1"></p>
+                        </div>
+
+                        <!-- TEAM MEMBERS ROW 2: Creative roles -->
+                        <div class="team-member1">
+                            <!-- TEAM MEMBER 2: Creative Director Dants -->
+                            <div class="team-member team-card">
+                                <div class="creativeDirector"></div>
+                                <h3>Umezinwa Elochukwu</h3>
+                                <p>Creative Director</p>
+                                
+                                <p id="role2"></p>
+                            </div>
+
+                            <!-- TEAM MEMBER 3: Manager Vivian -->
+                            <div class="team-member team-card">
+                                <div class="Manager"></div>
+                                <h3>Vivian Chibueze </h3>
+                                <p>Manager</p>
+                                <p id="role3"></p>
+                            </div>
+
+                            <!-- TEAM MEMBER 4: Fashion Designer Crystal -->
+                            <div class="team-member team-card" >
+                                <div class="FashionDesigner"></div>
+                                <h3>Adegbamigbe Oluwadamilola</h3>
+                                <p>Fashion Designer</p>
+                                <p id="role4"></p>
+                            </div>
+                        </div>
+
+                        <!-- TEAM MEMBERS ROW 3: Support roles -->
+                        <div class="team-member2">
+                            <!-- TEAM MEMBER 5: Sales Associate Tapsco -->
+                            <div class="team-member team-card" >
+                                <div class="SalesAssociate"></div>
+                                <h3>Akubueze Ekenedilichukwu</h3>
+                                <p>Sales Associate</p>
+                                <p id="role5"></p>
+                            </div>
+
+                            <!-- TEAM MEMBER 6: Marketing Manager Churchill -->
+                            <div class="team-member team-card" >
+                                <div class="MarketingManager"></div>
+                                <h3>Akpe Churchill Chibuike</h3>
+                                <p>Marketing Manager</p>
+                                <p id="role6"></p>
+                            </div>
+
+                            <!-- TEAM MEMBER 7: Admin Kelvin Usoro -->
+                            <div class="team-member team-card">
+                                <div class="admin"></div>
+                                <h3>Kelvin Usoro</h3>
+                                <p>Admin</p>
+                                <p id="role7"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-flex">
+                <!-- Footer company details and logo -->
+                <div class="Footer-details">
+                    <div class="footer-logo"></div>
+                    <p>Your trusted destination for elegant,fashion clothing. We offer a wide range of high-quality
+                        clothing for women.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr>
+            <!--Copyright Notice-->
+            <p>&copy; 2026 8-COUTURE. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
