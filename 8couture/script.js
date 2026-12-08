@@ -5,7 +5,25 @@
 
 
 function addCart() {
-    alert('Added to cart!');
+    let count = Number(localStorage.getItem('8couture-cart-count') || 0);
+    count += 1;
+    localStorage.setItem('8couture-cart-count', String(count));
+    showToast('Added to cart');
+}
+
+function showToast(message) {
+    let toast = document.querySelector('.toast');
+    if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast';
+        toast.setAttribute('role', 'status');
+        toast.setAttribute('aria-live', 'polite');
+        document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.classList.add('show');
+    window.clearTimeout(showToast.timeout);
+    showToast.timeout = window.setTimeout(() => toast.classList.remove('show'), 2600);
 }
 
 function showRole(id, role) {
@@ -45,15 +63,6 @@ function attachTeamCardClicks() {
     });
 }
 
-function setSendMessageAlerts() {
-    const forms = document.querySelectorAll('form[action="submit-form.php"]');
-    forms.forEach(form => {
-        form.addEventListener('submit', () => {
-            alert('Your message is being sent. Thank you!');
-        });
-    });
-}
-
 function toggleNav() {
     const navLinks = document.querySelector('.nav-links');
     const toggle = document.querySelector('.nav-toggle');
@@ -65,7 +74,44 @@ function toggleNav() {
 document.addEventListener('DOMContentLoaded', function() {
     setTeamHandlers();
     attachTeamCardClicks();
-    setSendMessageAlerts();
+
+    document.querySelectorAll('[data-add-cart]').forEach(button => {
+        button.addEventListener('click', addCart);
+    });
+
+    document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(form => {
+        form.addEventListener('submit', async event => {
+            event.preventDefault();
+            const submit = form.querySelector('[type="submit"]');
+            if (!submit) return;
+            submit.disabled = true;
+            submit.value = 'Sending...';
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { Accept: 'application/json' }
+                });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error(result.message || 'Unable to send message');
+                showToast('Thank you. Your message has been sent.');
+                form.reset();
+            } catch (error) {
+                showToast(error.message || 'Unable to send message. Please try again.');
+            } finally {
+                submit.disabled = false;
+                submit.value = 'Send Message';
+            }
+        });
+    });
+
+    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        if (link.getAttribute('href') === currentPage) {
+            link.setAttribute('aria-current', 'page');
+        }
+    });
 
     const toggle = document.querySelector('.nav-toggle');
     if (toggle) {
